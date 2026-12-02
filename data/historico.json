@@ -184,6 +184,14 @@
       "libres": 6,
       "proximamente": 0,
       "ocupadas": 21
+    },
+    {
+      "fecha": "2026-12-02",
+      "promocion_id": "27-viviendas-de-promocion-publica-en-alquiler-en-medina-del-campo-valladolid",
+      "total": 27,
+      "libres": 5,
+      "proximamente": 0,
+      "ocupadas": 22
     }
   ]
 }

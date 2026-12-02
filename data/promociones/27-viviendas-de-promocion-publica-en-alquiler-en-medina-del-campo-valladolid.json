@@ -10,7 +10,7 @@
   "provincia": "Valladolid",
   "direccion": "Calle de la Cerámica",
   "publicado_fuente": "2025-02-17T11:42:47+00:00",
-  "actualizado_fuente": "2026-11-26T07:58:13+00:00",
+  "actualizado_fuente": "2026-12-02T10:56:42+00:00",
   "documentos": [
     {
       "titulo": "BOCYL-D-04052026-82-22",
@@ -141,7 +141,7 @@
     {
       "portal": "Portal 1B",
       "piso": "1ºC",
-      "estado": "libre",
+      "estado": "ocupada",
       "habitaciones": 2,
       "m2": 60,
       "precio_eur_mes": 443
@@ -270,11 +270,11 @@
   "disponibilidad": {
     "publicada": true,
     "total": 27,
-    "libres": 6,
+    "libres": 5,
     "proximamente": 0,
-    "ocupadas": 21
+    "ocupadas": 22
   },
-  "capturado": "2026-11-26",
-  "sha256_pagina": "21b1f594cc2e16a4010417f887cdbbb50e2c6af42fd09dab8d3fa2892979a0d8",
-  "huella_datos": "5da536436bba5c8b9788f180b0b8c1bda804d48ff0076a7c312345610ea9f183"
+  "capturado": "2026-12-02",
+  "sha256_pagina": "f7d34e999dc751bd2d17b0761739c752aa91a743694acf2dc99f9b8f25ef4fc5",
+  "huella_datos": "1c2901d7b25a9e82c88d996b1d5fedb544cfb50d89970eba35a013666fb01e39"
 }
