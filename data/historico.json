@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16",
+  "actualizado": "2026-12-17",
   "registros": [
     {
       "fecha": "2026-08-13",
@@ -192,6 +192,14 @@
       "libres": 5,
       "proximamente": 0,
       "ocupadas": 22
+    },
+    {
+      "fecha": "2026-12-17",
+      "promocion_id": "27-viviendas-de-promocion-publica-en-alquiler-en-medina-del-campo-valladolid",
+      "total": 27,
+      "libres": 3,
+      "proximamente": 0,
+      "ocupadas": 24
     }
   ]
 }
