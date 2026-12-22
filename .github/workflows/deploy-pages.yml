@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy_1.outputs.page_url || steps.deploy_2.outputs.page_url || steps.deploy_3.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -38,5 +38,47 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./dist
-      - id: deploy
+
+      # deploy-pages consulta el artefacto recién subido y a veces todavía no
+      # aparece en el listado (actions/deploy-pages#451). Se reintenta solo el
+      # despliegue, nunca la subida: un segundo artefacto rompería el run.
+      - name: Publicar en GitHub Pages
+        id: deploy
         uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - name: Esperar antes de reintentar la publicación (5 s)
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 5
+
+      - name: Reintentar la publicación en GitHub Pages (1)
+        id: deploy_1
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - name: Esperar antes de reintentar la publicación (20 s)
+        if: steps.deploy.outcome == 'failure' && steps.deploy_1.outcome == 'failure'
+        run: sleep 20
+
+      - name: Reintentar la publicación en GitHub Pages (2)
+        id: deploy_2
+        if: steps.deploy.outcome == 'failure' && steps.deploy_1.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - name: Esperar antes de reintentar la publicación (60 s)
+        if: steps.deploy.outcome == 'failure' && steps.deploy_1.outcome == 'failure' && steps.deploy_2.outcome == 'failure'
+        run: sleep 60
+
+      - name: Reintentar la publicación en GitHub Pages (3)
+        id: deploy_3
+        if: steps.deploy.outcome == 'failure' && steps.deploy_1.outcome == 'failure' && steps.deploy_2.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - name: Comprobar que la publicación ha funcionado
+        if: steps.deploy.outcome == 'failure' && steps.deploy_1.outcome == 'failure' && steps.deploy_2.outcome == 'failure' && steps.deploy_3.outcome == 'failure'
+        run: |
+          echo "No se ha podido publicar en GitHub Pages tras varios intentos"
+          exit 1

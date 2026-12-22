@@ -17,6 +17,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  issues: write
 
 concurrency:
   group: datos
@@ -27,7 +28,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy_1.outputs.page_url || steps.deploy_2.outputs.page_url || steps.deploy_3.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -74,8 +75,50 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./dist
-      - id: deploy
+
+      # deploy-pages consulta el artefacto recién subido y a veces todavía no
+      # aparece en el listado (actions/deploy-pages#451). Se reintenta solo el
+      # despliegue, nunca la subida: un segundo artefacto rompería el run.
+      - name: Publicar en GitHub Pages
+        id: deploy
         uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - name: Esperar antes de reintentar la publicación (5 s)
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 5
+
+      - name: Reintentar la publicación en GitHub Pages (1)
+        id: deploy_1
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - name: Esperar antes de reintentar la publicación (20 s)
+        if: steps.deploy.outcome == 'failure' && steps.deploy_1.outcome == 'failure'
+        run: sleep 20
+
+      - name: Reintentar la publicación en GitHub Pages (2)
+        id: deploy_2
+        if: steps.deploy.outcome == 'failure' && steps.deploy_1.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - name: Esperar antes de reintentar la publicación (60 s)
+        if: steps.deploy.outcome == 'failure' && steps.deploy_1.outcome == 'failure' && steps.deploy_2.outcome == 'failure'
+        run: sleep 60
+
+      - name: Reintentar la publicación en GitHub Pages (3)
+        id: deploy_3
+        if: steps.deploy.outcome == 'failure' && steps.deploy_1.outcome == 'failure' && steps.deploy_2.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - name: Comprobar que la publicación ha funcionado
+        if: steps.deploy.outcome == 'failure' && steps.deploy_1.outcome == 'failure' && steps.deploy_2.outcome == 'failure' && steps.deploy_3.outcome == 'failure'
+        run: |
+          echo "No se ha podido publicar en GitHub Pages tras varios intentos"
+          exit 1
 
       # Si algo se rompe (la fuente rediseña su web, el parseo devuelve
       # basura, la comprobación de privacidad salta), que no se quede en un
@@ -93,8 +136,15 @@ jobs:
           if [ "$abiertas" != "0" ]; then
             echo "ya hay una incidencia abierta por esto"; exit 0
           fi
-          cuerpo="La actualización automática de hoy ha fallado, así que la web sigue mostrando los datos anteriores.\n\nEjecución: $EJECUCION\n\nSospechosos habituales:\n- la fuente ha cambiado su web y el parseo ya no encuentra lo que buscaba (scripts/lib.mjs)\n- la comprobación de coherencia ha parado la escritura a propósito\n- la comprobación de privacidad ha encontrado algo que no debía publicarse\n\nMientras esto siga roto, la web avisa por sí sola: a los cuatro días sin comprobar, sale un aviso en la cabecera."
+          # La etiqueta tiene que existir antes de usarla; si ya existe, la API
+          # devuelve 422 y se ignora.
           curl -sS -X POST -H "Authorization: Bearer $GH_TOKEN" \
+            "${{ github.api_url }}/repos/${{ github.repository }}/labels" \
+            -d '{"name":"actualizacion-parada","color":"d73a4a","description":"La actualización automática diaria ha fallado"}' \
+            -o /dev/null || true
+          cuerpo="La actualización automática de hoy ha fallado, así que la web sigue mostrando los datos anteriores.\n\nEjecución: $EJECUCION\n\nSospechosos habituales:\n- la fuente ha cambiado su web y el parseo ya no encuentra lo que buscaba (scripts/lib.mjs)\n- la comprobación de coherencia ha parado la escritura a propósito\n- la comprobación de privacidad ha encontrado algo que no debía publicarse\n- un fallo de red al leer la fuente o de publicación en GitHub Pages (ambos se reintentan)\n\nMientras esto siga roto, la web avisa por sí sola: a los cuatro días sin comprobar, sale un aviso en la cabecera."
+          codigo=$(curl -sS -o /dev/null -w '%{http_code}' -X POST -H "Authorization: Bearer $GH_TOKEN" \
             "${{ github.api_url }}/repos/${{ github.repository }}/issues" \
-            -d "$(printf '{"title":"La actualización automática ha fallado (%s)","labels":["actualizacion-parada"],"body":"%s"}' "$(date -u +%Y-%m-%d)" "$cuerpo")" \
-            -o /dev/null -w 'incidencia creada: %{http_code}\n'
+            -d "$(printf '{"title":"La actualización automática ha fallado (%s)","labels":["actualizacion-parada"],"body":"%s"}' "$(date -u +%Y-%m-%d)" "$cuerpo")")
+          echo "incidencia creada: $codigo"
+          [ "$codigo" = "201" ]

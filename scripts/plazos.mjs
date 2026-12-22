@@ -24,6 +24,7 @@ import {
   extraeReglasDePlazo, fechaDePublicacion, calculaFin, indiciosPersonales, norm, extraeHitos,
 } from './lib.mjs';
 import { textoDePdf, limpiaBoletin, selfTest as pdfSelfTest } from './pdf.mjs';
+import { pide as pedir } from './red.mjs';
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ORIGEN = 'https://tuyavivienda.es';
@@ -239,8 +240,8 @@ function siguienteDia(fecha) {
 // ------------------------------------------------------------------ red ----
 
 async function pide(url, modo = 'texto') {
-  const res = await fetch(url, { headers: { 'user-agent': UA, accept: '*/*' } });
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const res = await pedir(url, { headers: { 'user-agent': UA, accept: '*/*' } });
+  if (!res.ok) throw new Error(`HTTP ${res.status} al pedir ${url}`);
   const buffer = Buffer.from(await res.arrayBuffer());
   return modo === 'binario' ? { buffer } : { texto: buffer.toString('utf8') };
 }

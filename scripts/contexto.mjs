@@ -30,6 +30,7 @@ import path from 'node:path';
 import zlib from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 import { sha256 } from './lib.mjs';
+import { pide as pedir } from './red.mjs';
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const UA = 'AldeaPucelaVivienda/1.0 (+https://github.com/aldeapucela/vivienda-publica-; proyecto vecinal sin ánimo de lucro)';
@@ -237,7 +238,7 @@ async function actualizaCsv({ vigilancia, captura, forzar }) {
  * variable «POBLACIÓN DE DERECHO (TOTAL)» y devuelve una tabla vacía.
  */
 async function pideCsv(c) {
-  const res = await fetch(BROKER, {
+  const res = await pedir(BROKER, {
     method: 'POST',
     headers: {
       'user-agent': UA,
@@ -430,7 +431,7 @@ async function vigila(previa, forzar = false) {
 }
 
 async function pide(url) {
-  const res = await fetch(url, { headers: { 'user-agent': UA, accept: '*/*' } });
+  const res = await pedir(url, { headers: { 'user-agent': UA, accept: '*/*' } });
   if (!res.ok) throw new Error(`HTTP ${res.status} al pedir ${url}`);
   return res.text();
 }

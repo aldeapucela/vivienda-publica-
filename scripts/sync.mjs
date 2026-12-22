@@ -20,6 +20,7 @@ import { fileURLToPath } from 'node:url';
 import {
   parseFicha, parseRobots, robotsPermite, rutaDeUrl, sha256, selfTest, norm, huellaDatos,
 } from './lib.mjs';
+import { pide as pedir } from './red.mjs';
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ORIGEN = 'https://tuyavivienda.es';
@@ -161,7 +162,7 @@ async function desdeOrigen() {
 }
 
 async function pide(url) {
-  const res = await fetch(url, { headers: { 'user-agent': UA, accept: '*/*' } });
+  const res = await pedir(url, { headers: { 'user-agent': UA, accept: '*/*' } });
   if (!res.ok) throw new Error(`HTTP ${res.status} al pedir ${url}`);
   const buf = Buffer.from(await res.arrayBuffer());
   return { texto: buf.toString('utf8'), sha256: sha256(buf) };
