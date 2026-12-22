@@ -76,6 +76,13 @@ se pregunta, no se busca la manera de saltarla.
 - El parser vive en `scripts/lib.mjs` y es puro: se prueba sin red, con `fixtures/`.
 - `scripts/contexto.mjs` es puro sin flags: lee los CSV de `fuentes/jcyl/` y cruza. Solo toca la red
   con `--actualizar` (mira la ficha y baja el CSV si hay novedad) y con `--forzar`.
+- Las peticiones de red salen por `scripts/red.mjs`: tiempo máximo de 60 s y hasta 3 intentos con
+  5 s de espera solo ante fallos de red (nunca ante respuestas HTTP 4xx/5xx), informando de la causa
+  real. La pausa de 2 s entre peticiones a la fuente sigue en cada script.
+- En los workflows, la publicación en Pages reintenta solo el despliegue (5, 20 y 60 s) si el
+  artefacto aún no aparece (`actions/deploy-pages#451`); nunca se reintenta la subida, porque un
+  segundo artefacto `github-pages` rompe el run. El aviso de fallo abre una incidencia con etiqueta
+  `actualizacion-parada` y necesita el permiso `issues: write`.
 - Los textos de la web están en `docs/*.md` y en `scripts/build.mjs`; no hay CMS.
 - Si la fuente cambia su HTML, se arregla el parser y se añade un caso al self-test. No se
   «apaña» el dato a mano en `data/`.

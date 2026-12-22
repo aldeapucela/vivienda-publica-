@@ -87,7 +87,8 @@ oficial va en el texto, no en la marca.
 - **Guardarraíles.** `npm test` = self-test del parser (sin red) + test de privacidad que corta el
   build si aparece algo que parezca un nombre, un DNI, un correo o un teléfono, o si alguien
   descarga un listado nominal. Tres workflows: pruebas en cada PR, actualización diaria y
-  despliegue.
+  despliegue. La actualización diaria reintenta los fallos puntuales de red (`scripts/red.mjs`) y
+  de publicación en Pages, y abre una incidencia si aun así falla.
 
 Números del primer día (13/08/2026): 428 viviendas anunciadas en la provincia; 86 marcadas como
 libres de las 101 que aparecen en tablas publicadas; 2 promociones con desfase entre las viviendas

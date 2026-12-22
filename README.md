@@ -111,6 +111,7 @@ la web no carga nada de terceros.
 |---|---|
 | `scripts/sync.mjs` | Ingesta: robots + sitemap + fichas → `data/`. |
 | `scripts/lib.mjs` | Parser puro y utilidades (robots, privacidad). Se prueba sin red. |
+| `scripts/red.mjs` | Cliente HTTP común: tiempo máximo, 3 intentos ante fallos de red con 5 s de espera y detalle de la causa. Los errores HTTP de la fuente no se reintentan. |
 | `scripts/plazos.mjs` | Lee los boletines oficiales y extrae los plazos → `data/plazos.json`. |
 | `scripts/pdf.mjs` | Lector de texto de PDF, sin dependencias. |
 | `scripts/avisos.mjs` | Detecta qué ha cambiado y qué plazos se acercan → `data/avisos.json`. |
@@ -185,16 +186,24 @@ Tres cosas que hacen que esto se pueda dejar solo:
 - **Si la fuente cambia de forma, no se publica basura.** Antes de escribir, `sync.mjs` comprueba que
   lo leído cuadra: número de promociones, nombres, localidades, cuántas publican tabla y cuántos
   documentos hay. Si algo se desploma, aborta y la web se queda con los datos anteriores.
+- **Un corte de red puntual o la lentitud de Pages no tiran la actualización.** Las peticiones salen
+  por `scripts/red.mjs` (hasta 3 intentos con 5 s de espera solo ante fallos de red; las respuestas
+  HTTP de error se cuentan tal cual) y la publicación en GitHub Pages reintenta solo el despliegue a
+  los 5, 20 y 60 s si el artefacto recién subido aún no aparece en el listado
+  (`actions/deploy-pages#451`). La subida no se repite nunca: un segundo artefacto `github-pages`
+  haría fallar el run por duplicado.
 - **Si la actualización se rompe, se nota.** El workflow abre una incidencia con la etiqueta
-  `actualizacion-parada` (solo una a la vez), y la propia web avisa en su cabecera si los datos llevan
-  más de cuatro días sin comprobarse. Ese aviso lo calcula el navegador de quien entra: si el circuito
-  muere, la web ya no se regenera y nadie más podría darse cuenta.
+  `actualizacion-parada` (solo una a la vez; necesita el permiso `issues: write`), y la propia web
+  avisa en su cabecera si los datos llevan más de cuatro días sin comprobarse. Ese aviso lo calcula
+  el navegador de quien entra: si el circuito muere, la web ya no se regenera y nadie más podría
+  darse cuenta.
 
 ## Operación y mantenimiento
 
-- **El cron** (`.github/workflows/update.yml`) corre una vez al día. Si `data/` cambia, commitea y
+- **El cron** (`.github/workflows/update.yml`) corre dos veces al día. Si `data/` cambia, commitea y
   despliega en la misma ejecución. GitHub retrasa o salta crons: para forzarlo, *Actions → Actualizar
-  datos → Run workflow*.
+  datos → Run workflow*. Si falla un despliegue, no reejecutes ese mismo run (duplicaría el artefacto
+  `github-pages`): usa *Run workflow* para lanzar uno nuevo.
 - **Si la fuente cambia su HTML**, el sync avisará (promociones sin tabla o campos a `null`). Se
   arregla `scripts/lib.mjs` y se añade el caso al self-test; nunca se edita `data/` a mano.
 - **Localidad nueva sin provincia:** el sync lo dice al final de la ejecución. Se añade a

@@ -89,6 +89,9 @@ Con educación, que la fuente es de todos:
 
 - Una petición cada dos segundos, una vez al día. Son 27 páginas: menos carga que una persona
   navegando.
+- Cada petición tiene un tiempo máximo de 60 s y hasta tres intentos ante un fallo de red, con
+  cinco segundos entre intentos. Solo se reintentan los fallos de red, nunca las respuestas de
+  error de la fuente.
 - Cada documento oficial se lee una sola vez; después ya no se vuelve a pedir.
 - El programa se identifica al pedir cada página y deja un enlace a este proyecto, por si desde
   SOMACYL quieren decirnos algo.
