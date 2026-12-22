@@ -10,7 +10,7 @@
   "provincia": "Valladolid",
   "direccion": "Calle de la Cerámica",
   "publicado_fuente": "2025-02-17T11:42:47+00:00",
-  "actualizado_fuente": "2026-12-17T12:46:16+00:00",
+  "actualizado_fuente": "2026-12-22T14:29:06+00:00",
   "documentos": [
     {
       "titulo": "BOCYL-D-04052026-82-22",
@@ -274,7 +274,7 @@
     "proximamente": 0,
     "ocupadas": 24
   },
-  "capturado": "2026-12-17",
-  "sha256_pagina": "7ad565b9fb843b333a55a5d1a397f1bb36a1db6300b369d5887e61c68959ba42",
-  "huella_datos": "5a8a699ecce113e251ebaa70507e50b841649a880a56122905b155221e5effad"
+  "capturado": "2026-12-22",
+  "sha256_pagina": "47e35bbd26335fd0a0d1de64c83b085585bdd10f607a5da334a23211c416ab54",
+  "huella_datos": "70a9aff141b313206a997761fbc810f532e19a8d73e6b3b38c0f7e856e7d4144"
 }
