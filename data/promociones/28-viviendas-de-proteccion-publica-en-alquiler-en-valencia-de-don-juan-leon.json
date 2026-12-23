@@ -9,8 +9,8 @@
   "localidad": "Valencia de Don Juan",
   "provincia": "León",
   "direccion": "Av. Rey Juan Carlos I, C/ Dos de Mayo nº 4, 6, 8, 10 . 24200 – Valencia de Don Juan (León)",
-  "publicado_fuente": "2023-05-12T08:08:57+00:00",
-  "actualizado_fuente": "2026-08-11T10:40:59+00:00",
+  "publicado_fuente": "2023-05-12T08:08:57+02:00",
+  "actualizado_fuente": "2026-08-11T10:40:59+02:00",
   "documentos": [
     {
       "titulo": "Procedimiento segunda convocatoria",
@@ -170,7 +170,7 @@
     "proximamente": 0,
     "ocupadas": 17
   },
-  "capturado": "2026-08-17",
-  "sha256_pagina": "2b239e5a024b2d6a4b06d6e244106998257a8921377b64a721dd6b64ca52b907",
-  "huella_datos": "0b81037279bd04ddffcf1859c73fdbe61024fc9cf4ba1da3a05b6d8c30f239b9"
+  "capturado": "2026-12-23",
+  "sha256_pagina": "9b2ebacfc9db6374be7e93330c9ff637bc9679910a5431bc2c5664ffd18af990",
+  "huella_datos": "0f37eea6dc0aaaaf446e6304bec9397c84710387fb3b991809250cc69e4bd668"
 }

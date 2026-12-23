@@ -9,8 +9,8 @@
   "localidad": "Miranda de Ebro",
   "provincia": "Burgos",
   "direccion": "Avenida de Europa",
-  "publicado_fuente": "2025-05-19T11:27:54+00:00",
-  "actualizado_fuente": "2025-05-19T11:28:19+00:00",
+  "publicado_fuente": "2025-05-19T11:27:54+02:00",
+  "actualizado_fuente": "2025-05-19T11:28:19+02:00",
   "documentos": [],
   "viviendas": [],
   "disponibilidad": {
@@ -20,7 +20,7 @@
     "proximamente": null,
     "ocupadas": null
   },
-  "capturado": "2026-08-17",
-  "sha256_pagina": "7b186e0fe1025759ffa1d26619a7453f6495f82e7aefe6aed660aae5e6871f40",
-  "huella_datos": "77829506022c73129f20d9bfb928bd4dd16bc293c09cf36197be8ce09f4694d9"
+  "capturado": "2026-12-23",
+  "sha256_pagina": "3258b4a4e6fe483e5610f1cb655eb333983df972391ff68c2f726200357b315f",
+  "huella_datos": "7801d7123804a848888b0925fd787b78020f83b512b60304906543a5deaa3712"
 }

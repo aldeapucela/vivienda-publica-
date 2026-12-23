@@ -9,8 +9,8 @@
   "localidad": "Astorga",
   "provincia": "León",
   "direccion": "Carretera Madrid-Coruña nº 249 . 24700 – Astorga (León)",
-  "publicado_fuente": "2023-05-12T06:57:45+00:00",
-  "actualizado_fuente": "2026-08-11T10:48:49+00:00",
+  "publicado_fuente": "2023-05-12T06:57:45+02:00",
+  "actualizado_fuente": "2026-08-11T10:48:49+02:00",
   "documentos": [
     {
       "titulo": "Procedimiento segunda convocatoria",
@@ -114,7 +114,7 @@
     "proximamente": 0,
     "ocupadas": 10
   },
-  "capturado": "2026-08-17",
-  "sha256_pagina": "5f30af5c3d302333e1dc961652cef9f8e9182e8afe702a97aecbbd1e175a28ef",
-  "huella_datos": "1cb9fb9d7553ac87d08bd669b50556be6d8cf625c1897ae380d3fbbd7927f8a4"
+  "capturado": "2026-12-23",
+  "sha256_pagina": "db3e03e2c32cfbd28b2f08f37082990d2585d90f22f2a1419bc405118ce9348f",
+  "huella_datos": "9add93f6d20edd9459cfde5959047e8b6cc3ec2a78d0a38c7b3a0d48f17dd2de"
 }

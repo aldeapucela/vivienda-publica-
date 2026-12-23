@@ -9,8 +9,8 @@
   "localidad": "Medina del Campo",
   "provincia": "Valladolid",
   "direccion": "Calle de la Cerámica",
-  "publicado_fuente": "2025-02-17T11:42:47+00:00",
-  "actualizado_fuente": "2026-12-22T14:29:06+00:00",
+  "publicado_fuente": "2025-02-17T11:42:47+01:00",
+  "actualizado_fuente": "2026-12-22T14:29:06+01:00",
   "documentos": [
     {
       "titulo": "BOCYL-D-04052026-82-22",
@@ -274,7 +274,7 @@
     "proximamente": 0,
     "ocupadas": 24
   },
-  "capturado": "2026-12-22",
-  "sha256_pagina": "47e35bbd26335fd0a0d1de64c83b085585bdd10f607a5da334a23211c416ab54",
-  "huella_datos": "70a9aff141b313206a997761fbc810f532e19a8d73e6b3b38c0f7e856e7d4144"
+  "capturado": "2026-12-23",
+  "sha256_pagina": "adaa9b69aaa22ac38c494e8b11b808b56f1a01fa30d2c061e9c2d6b6111795bb",
+  "huella_datos": "1225e0120d3c3dff7edf7aa1f99e08e5db2089ccb1dcf332c6a59cd04d76ff93"
 }

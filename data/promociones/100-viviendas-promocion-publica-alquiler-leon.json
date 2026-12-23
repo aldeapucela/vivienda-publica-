@@ -9,8 +9,8 @@
   "localidad": "León",
   "provincia": "León",
   "direccion": "C/ Santa María Josefa c.v C/ Posadera Aldonza",
-  "publicado_fuente": "2025-04-25T11:25:20+00:00",
-  "actualizado_fuente": "2025-05-16T11:06:47+00:00",
+  "publicado_fuente": "2025-04-25T11:25:20+02:00",
+  "actualizado_fuente": "2025-05-16T11:06:47+02:00",
   "documentos": [],
   "viviendas": [],
   "disponibilidad": {
@@ -20,7 +20,7 @@
     "proximamente": null,
     "ocupadas": null
   },
-  "capturado": "2026-08-17",
-  "sha256_pagina": "4bdbe38480f56aefb31a59a7c8328774845b9fa757f59fff65bfcd4673e3c0df",
-  "huella_datos": "3574ce8585b603e614b470cdd62a0c2eb9159cb2ee9d259697f629c517864b37"
+  "capturado": "2026-12-23",
+  "sha256_pagina": "96662f74c7a8b176c18fafdb0be0f11a0e572aa10eb262c1d6985b37684b82d0",
+  "huella_datos": "378f9c10a9aa9b39e821cc9cdde9652eeebff4d439c998e191d81a2ec2e7c2b3"
 }

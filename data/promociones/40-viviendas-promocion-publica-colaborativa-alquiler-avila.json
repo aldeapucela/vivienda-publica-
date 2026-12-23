@@ -9,8 +9,8 @@
   "localidad": "Ávila",
   "provincia": "Ávila",
   "direccion": "C/ Caléndula",
-  "publicado_fuente": "2025-02-17T12:48:25+00:00",
-  "actualizado_fuente": "2025-05-14T10:54:27+00:00",
+  "publicado_fuente": "2025-02-17T12:48:25+01:00",
+  "actualizado_fuente": "2025-05-14T10:54:27+02:00",
   "documentos": [],
   "viviendas": [],
   "disponibilidad": {
@@ -20,7 +20,7 @@
     "proximamente": null,
     "ocupadas": null
   },
-  "capturado": "2026-08-17",
-  "sha256_pagina": "dad79a5b756191188332b76200140b3c8dc41d7e80f50c496b7690726ed4fce9",
-  "huella_datos": "98538b32a88e4877f034041d8485c887f5ce0e0b644ee70dbf0989679f707c06"
+  "capturado": "2026-12-23",
+  "sha256_pagina": "d558781b241987f07fec40fa53daef714ef55a98a3adf143ba00285632f3e312",
+  "huella_datos": "4e492992eed9e90bc767545c3774a7641994066544c8386170d5701b557af6f6"
 }

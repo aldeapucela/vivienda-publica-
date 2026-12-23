@@ -9,8 +9,8 @@
   "localidad": "Ciudad Rodrigo",
   "provincia": "Salamanca",
   "direccion": "Carretera de Salamanca nº 174. 37500 – Ciudad Rodrigo (Salamanca)",
-  "publicado_fuente": "2023-05-12T07:18:48+00:00",
-  "actualizado_fuente": "2026-06-19T12:18:48+00:00",
+  "publicado_fuente": "2023-05-12T07:18:48+02:00",
+  "actualizado_fuente": "2026-06-19T12:18:48+02:00",
   "documentos": [
     {
       "titulo": "Procedimiento segunda convocatoria",
@@ -33,7 +33,7 @@
     "proximamente": null,
     "ocupadas": null
   },
-  "capturado": "2026-08-17",
-  "sha256_pagina": "cfe12e9a1f34935d6fec89a591eed8514e5d00383c0267767eef016b50847293",
-  "huella_datos": "0be0661f9c220c8d2e65d98038a4c2942b96c6cfd8a7a3e6f4fcd3ff6a88361c"
+  "capturado": "2026-12-23",
+  "sha256_pagina": "d989ff9c3a68f4ba44deed1895c47e1123dd4a20b66360749a186f2a84c9bf55",
+  "huella_datos": "7e2765bafb0ab9761d8ff2b35880b5ac6f501bfe9a81bb7e15f2d8ae0aaecf30"
 }

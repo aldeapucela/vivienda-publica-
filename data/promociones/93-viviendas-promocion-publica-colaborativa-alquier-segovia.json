@@ -9,8 +9,8 @@
   "localidad": "Segovia",
   "provincia": "Segovia",
   "direccion": "Carretera de Valdevilla",
-  "publicado_fuente": "2025-02-17T11:19:22+00:00",
-  "actualizado_fuente": "2025-05-14T09:03:26+00:00",
+  "publicado_fuente": "2025-02-17T11:19:22+01:00",
+  "actualizado_fuente": "2025-05-14T09:03:26+02:00",
   "documentos": [],
   "viviendas": [],
   "disponibilidad": {
@@ -20,7 +20,7 @@
     "proximamente": null,
     "ocupadas": null
   },
-  "capturado": "2026-08-17",
-  "sha256_pagina": "a6f89390616b59a3a45d238deeb942c90430ef375aae2ea85df73b2b106fe93a",
-  "huella_datos": "d3258000006b2aecf98e9dbd7635d9ab204a3f9541babd86097919489742eb0e"
+  "capturado": "2026-12-23",
+  "sha256_pagina": "6d190a105172c27a90c7893fe99f23b740b8e7190a676abd7c673a91c9503946",
+  "huella_datos": "c5a9fc09e13574b1e2e985da138ef3e477a338b0730b1676923224b4606f831e"
 }

@@ -9,8 +9,8 @@
   "localidad": "Peñaranda de Bracamonte",
   "provincia": "Salamanca",
   "direccion": "Calle Obras Públicas nº 1-20 . 37300-Peñaranda de Bracamonte (Salamanca)",
-  "publicado_fuente": "2023-05-12T07:24:45+00:00",
-  "actualizado_fuente": "2026-06-19T12:18:11+00:00",
+  "publicado_fuente": "2023-05-12T07:24:45+02:00",
+  "actualizado_fuente": "2026-06-19T12:18:11+02:00",
   "documentos": [
     {
       "titulo": "Procedimiento segunda convocatoria",
@@ -33,7 +33,7 @@
     "proximamente": null,
     "ocupadas": null
   },
-  "capturado": "2026-08-17",
-  "sha256_pagina": "3f1fe18465e2da5586c0ec17435da2d608ab8a4df25e1643e256aceb658f5668",
-  "huella_datos": "4b2970d20ea829d81174660c08dfd6298915f2a4ec6a6e5d30b1ef68e899a4bf"
+  "capturado": "2026-12-23",
+  "sha256_pagina": "07be0c6ca66f0c7e8780b06782382eba8a4eabb6e0267b29eaa6efc49fdd61e8",
+  "huella_datos": "dd1cbd93a09983210e6725420eea0b10c50c0389b671a7ec2ca99f40b1e715a2"
 }

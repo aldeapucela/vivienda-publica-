@@ -9,8 +9,8 @@
   "localidad": "Valladolid",
   "provincia": "Valladolid",
   "direccion": "C/ de los Jardines de los Alcázares de Sevilla esquina C/ Jardines de Sabatini.",
-  "publicado_fuente": "2025-02-10T12:02:13+00:00",
-  "actualizado_fuente": "2026-10-28T12:26:16+00:00",
+  "publicado_fuente": "2025-02-10T12:02:13+01:00",
+  "actualizado_fuente": "2026-10-28T12:26:16+01:00",
   "documentos": [
     {
       "titulo": "BOPVA-A-2026-01944",
@@ -560,7 +560,7 @@
     "proximamente": 0,
     "ocupadas": 0
   },
-  "capturado": "2026-10-28",
-  "sha256_pagina": "1951a3dfb81cdf7401fec6343714216adb09cde1f9d7661d3c3c1a1bd13cae30",
-  "huella_datos": "f8a643db35709ede2a4138519fac9b6301aff8593522612052d684f3e0fc7660"
+  "capturado": "2026-12-23",
+  "sha256_pagina": "868a50ffa09b98d0d0a0cb3fd8d936f766f8812eb50b845018527483be7ee6d7",
+  "huella_datos": "929e4d04bd76b224d4a9a69d859718b7ef84bda9114799bf9216754df3f91f22"
 }

@@ -9,8 +9,8 @@
   "localidad": "Paredes de Nava",
   "provincia": "Palencia",
   "direccion": "C/ Circunvalación nº 90. 34300 – Paredes de Nava (Palencia)",
-  "publicado_fuente": "2025-01-30T08:33:06+00:00",
-  "actualizado_fuente": "2026-08-11T10:35:48+00:00",
+  "publicado_fuente": "2025-01-30T08:33:06+01:00",
+  "actualizado_fuente": "2026-08-11T10:35:48+02:00",
   "documentos": [
     {
       "titulo": "Listado de admitidos",
@@ -120,7 +120,7 @@
     "proximamente": 0,
     "ocupadas": 10
   },
-  "capturado": "2026-08-17",
-  "sha256_pagina": "3e811a655360923533eab62b0bacb4fd05f402969fb461215d8a12139d584f17",
-  "huella_datos": "a8f8aedc872169485c3ff52821d873ddef913bc49fe65bbb4a941f96b95a9b11"
+  "capturado": "2026-12-23",
+  "sha256_pagina": "771b3cac2da19c5986cf6191bf18c9ff2fac1b7c389d947b13a12b6f1f087434",
+  "huella_datos": "44efa349ff4bdc121e71e9ac2569cef0bd2127c81ca656ce04e30e3d85d8544a"
 }

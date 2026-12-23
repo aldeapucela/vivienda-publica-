@@ -9,8 +9,8 @@
   "localidad": "El Barco de Ávila",
   "provincia": "Ávila",
   "direccion": "Avenida Gredos, 2 -11; 05600 – El Barco de Ávila (Ávila)",
-  "publicado_fuente": "2023-05-12T06:43:13+00:00",
-  "actualizado_fuente": "2026-08-11T10:55:16+00:00",
+  "publicado_fuente": "2023-05-12T06:43:13+02:00",
+  "actualizado_fuente": "2026-08-11T10:55:16+02:00",
   "documentos": [
     {
       "titulo": "Procedimiento segunda convocatoria",
@@ -114,7 +114,7 @@
     "proximamente": 0,
     "ocupadas": 10
   },
-  "capturado": "2026-08-17",
-  "sha256_pagina": "f721cb6787134be2411e759aed823c3472f9c4f7c6d4aec2a46ff97a83461a8b",
-  "huella_datos": "f8782576e84630e258bd70ba36da63576ff66a83693566c1bdfd3799a771a060"
+  "capturado": "2026-12-23",
+  "sha256_pagina": "7b6cf633c6970aadb9f9974da4345607b87b588dc65f7b1d0ae0f60fa237339a",
+  "huella_datos": "4c3d6337fee5a8754eb7233ac9fb4bdce809a630cefa8d53ffe5036be0c4104c"
 }

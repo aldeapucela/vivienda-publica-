@@ -9,8 +9,8 @@
   "localidad": "Villalón de Campos",
   "provincia": "Valladolid",
   "direccion": "C/ Constitución nº 61. 47600 – Villalón de Campos (Valladolid)",
-  "publicado_fuente": "2024-05-29T09:51:12+00:00",
-  "actualizado_fuente": "2026-08-11T10:24:37+00:00",
+  "publicado_fuente": "2024-05-29T09:51:12+02:00",
+  "actualizado_fuente": "2026-08-11T10:24:37+02:00",
   "documentos": [
     {
       "titulo": "Procedimiento segunda convocatoria",
@@ -154,7 +154,7 @@
     "proximamente": 0,
     "ocupadas": 15
   },
-  "capturado": "2026-08-17",
-  "sha256_pagina": "392f8d4f2443900699289ed1809dea482244fe7f3694f5e2f9111255169306f4",
-  "huella_datos": "107fd3e53b325fe19d95cdce35a8fe54887f10f25d23f2af4a7a1f10ec4d74ad"
+  "capturado": "2026-12-23",
+  "sha256_pagina": "9d77a1b153c8415c51326fe22c65d591e09ed621c7dd5cf64d9ece42286d17de",
+  "huella_datos": "764faf3e314133fe4605128058d7d561f4dbb1ddc7f6243a1c2ac286f62cc616"
 }

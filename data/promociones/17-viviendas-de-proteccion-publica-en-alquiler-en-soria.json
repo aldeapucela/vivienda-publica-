@@ -9,8 +9,8 @@
   "localidad": "Soria",
   "provincia": "Soria",
   "direccion": "Avenida de Valladolid nº 39. 42004 – Soria",
-  "publicado_fuente": "2023-05-12T08:17:57+00:00",
-  "actualizado_fuente": "2026-08-11T10:38:55+00:00",
+  "publicado_fuente": "2023-05-12T08:17:57+02:00",
+  "actualizado_fuente": "2026-08-11T10:38:55+02:00",
   "documentos": [
     {
       "titulo": "Calidades",
@@ -164,7 +164,7 @@
     "proximamente": 0,
     "ocupadas": 17
   },
-  "capturado": "2026-08-17",
-  "sha256_pagina": "e9bfa2a95d7be76960d096dae420d737ad8161814b8a778ebd115aeb4f8a557f",
-  "huella_datos": "0177aaf77c65fce2134520b09f4f8d895843a68ccddfe54d7d36dc0a1e7eb38a"
+  "capturado": "2026-12-23",
+  "sha256_pagina": "12cadb2607e904480e85a9abbb83def6cf4239bf8a87885b796c33dddbf91328",
+  "huella_datos": "121bd438093d87a6cfede6806daf701bcec4f5e6d0d4815d7263163796aa95bf"
 }

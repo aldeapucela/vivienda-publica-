@@ -9,8 +9,8 @@
   "localidad": "Burgos",
   "provincia": "Burgos",
   "direccion": "C/ Lazarillo de Tormes, C/ Esteban Saez Alvarado",
-  "publicado_fuente": "2025-05-23T07:46:38+00:00",
-  "actualizado_fuente": "2026-02-23T07:27:20+00:00",
+  "publicado_fuente": "2025-05-23T07:46:38+02:00",
+  "actualizado_fuente": "2026-02-23T07:27:20+01:00",
   "documentos": [],
   "viviendas": [],
   "disponibilidad": {
@@ -20,7 +20,7 @@
     "proximamente": null,
     "ocupadas": null
   },
-  "capturado": "2026-08-17",
-  "sha256_pagina": "d70f52bfc2b32d6db7cf8624e3f369a20cb8fbc317d178dcedea391cbba7bc43",
-  "huella_datos": "3f560077dc4367bf19bcb480ac909fe7fe0c0f9273d950e876e65f5b2f367dbc"
+  "capturado": "2026-12-23",
+  "sha256_pagina": "a007e501ba97f0ed1d551465960d4becbc9ca8b2275b5ad19f017f5678960f70",
+  "huella_datos": "57c3273909537f8516edd7228b861695c72c4c2e670d3c0780f1f49600b6622b"
 }

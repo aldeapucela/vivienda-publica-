@@ -9,8 +9,8 @@
   "localidad": "Puebla de Sanabria",
   "provincia": "Zamora",
   "direccion": "C/ Parque Obras Públicas 1 -14. 49300-Puebla de Sanabria (Zamora)",
-  "publicado_fuente": "2025-03-18T09:09:33+00:00",
-  "actualizado_fuente": "2026-08-11T10:42:55+00:00",
+  "publicado_fuente": "2025-03-18T09:09:33+01:00",
+  "actualizado_fuente": "2026-08-11T10:42:55+02:00",
   "documentos": [
     {
       "titulo": "Calidades",
@@ -108,7 +108,7 @@
     "proximamente": 0,
     "ocupadas": 10
   },
-  "capturado": "2026-08-17",
-  "sha256_pagina": "8c8ce7a291914329b3b17ca60b075ed3f229a9ab4752b81b9f42afdb20453080",
-  "huella_datos": "1b33de8d9f5077f3306195d2ee22e040224cf318d1689ed58d4c2e4704b1ce39"
+  "capturado": "2026-12-23",
+  "sha256_pagina": "c97f7da6f588eab7083d48adcc2a6fc669ba1760090ee664aff0a3a99ee6e412",
+  "huella_datos": "f9929b737a359317e479b6362f25e74e5790d7f8c10290c9674d59186b78aa84"
 }

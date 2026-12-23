@@ -9,8 +9,8 @@
   "localidad": "Zamora",
   "provincia": "Zamora",
   "direccion": "Avenida de la Frontera, 3 -5; 49026 – Zamora",
-  "publicado_fuente": "2023-05-11T09:15:28+00:00",
-  "actualizado_fuente": "2026-08-11T10:33:09+00:00",
+  "publicado_fuente": "2023-05-11T09:15:28+02:00",
+  "actualizado_fuente": "2026-08-11T10:33:09+02:00",
   "documentos": [
     {
       "titulo": "Procedimiento segunda convocatoria",
@@ -106,7 +106,7 @@
     "proximamente": 0,
     "ocupadas": 9
   },
-  "capturado": "2026-08-17",
-  "sha256_pagina": "770770e8758fba2b9f50aeca39e443c7c6a389e40ebab897dd0511659b5221d0",
-  "huella_datos": "7993bc4afe6f89d77723c7926e4e51f33e7fc159f6033eded4dfca84db4ff9df"
+  "capturado": "2026-12-23",
+  "sha256_pagina": "5921f5909906a60203683f8125711484d48d36c8cd14ecb54ca6dcde154f0c69",
+  "huella_datos": "3e97b1e0544e7d7bacc1194837db1e7d07e080fbf3baf1a192b3b6bfc2cfee67"
 }

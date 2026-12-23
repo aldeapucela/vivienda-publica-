@@ -9,8 +9,8 @@
   "localidad": "Zamora",
   "provincia": "Zamora",
   "direccion": "Calle Burgos nº12.",
-  "publicado_fuente": "2025-04-04T07:35:57+00:00",
-  "actualizado_fuente": "2025-06-04T10:22:11+00:00",
+  "publicado_fuente": "2025-04-04T07:35:57+02:00",
+  "actualizado_fuente": "2025-06-04T10:22:11+02:00",
   "documentos": [],
   "viviendas": [],
   "disponibilidad": {
@@ -20,7 +20,7 @@
     "proximamente": null,
     "ocupadas": null
   },
-  "capturado": "2026-08-17",
-  "sha256_pagina": "95d73e5dc3d821df20a90212e6221b1ec7933c5527afea89bda3b33311001750",
-  "huella_datos": "686bd0a0524e2c36e912c9df51e8314f7a7bcde6d63c8cb736984208b9f9ea50"
+  "capturado": "2026-12-23",
+  "sha256_pagina": "69ce559f39ace3b4ae10f4cd1759815ce94b65e59fbd8d5a5fe325b9e5838e86",
+  "huella_datos": "8f21ec9db551a0ad3c607c2d0670558dd4c676d1ede97e38ed71c64cdf4bde2d"
 }

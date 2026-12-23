@@ -9,8 +9,8 @@
   "localidad": "Santa Cristina de la Polvorosa",
   "provincia": "Zamora",
   "direccion": "Calle Elisardo Fernández, 2-9; 49620 – Santa Cristina de la Polvorosa (Zamora)",
-  "publicado_fuente": "2023-05-15T15:32:34+00:00",
-  "actualizado_fuente": "2025-05-14T10:18:52+00:00",
+  "publicado_fuente": "2023-05-15T15:32:34+02:00",
+  "actualizado_fuente": "2025-05-14T10:18:52+02:00",
   "documentos": [],
   "viviendas": [],
   "disponibilidad": {
@@ -20,7 +20,7 @@
     "proximamente": null,
     "ocupadas": null
   },
-  "capturado": "2026-08-17",
-  "sha256_pagina": "2ec07b5f54a63ad9998da7f31effa4fa7dfe35b773152266896db5d1a99b8748",
-  "huella_datos": "e4d2f16aecad462281f1ce49c9b77454b81828d230bb6b31eebc3a84a58987de"
+  "capturado": "2026-12-23",
+  "sha256_pagina": "71fed630e33b07236164d3a2144fecaa93f47de53cec0b3cb41bf7fd62d84717",
+  "huella_datos": "236191012affc57b7dede73d25d698eba3cf70ad3519884fecf80a04d303e1b9"
 }

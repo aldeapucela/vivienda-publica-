@@ -9,8 +9,8 @@
   "localidad": "Ponferrada",
   "provincia": "León",
   "direccion": "Calle Andrés Viloria",
-  "publicado_fuente": "2025-04-25T11:34:02+00:00",
-  "actualizado_fuente": "2025-05-16T11:12:37+00:00",
+  "publicado_fuente": "2025-04-25T11:34:02+02:00",
+  "actualizado_fuente": "2025-05-16T11:12:37+02:00",
   "documentos": [],
   "viviendas": [],
   "disponibilidad": {
@@ -20,7 +20,7 @@
     "proximamente": null,
     "ocupadas": null
   },
-  "capturado": "2026-08-17",
-  "sha256_pagina": "859781a3540b9aec0f1cbee5ed45cb9d11ac4b1ef757f3a5c96982ec8c206c43",
-  "huella_datos": "3d25dfcf712b6be584442e844d8a7fab154b257fa845c2710401991f1e49f873"
+  "capturado": "2026-12-23",
+  "sha256_pagina": "056e3c99f44e35b88199bde1e719d3c4cd6ac38a85e3da4a6bf3d64ee74331db",
+  "huella_datos": "25adf0e66fd8965b751768584dbd2923f261d79d66e17ce065931fa2b6e9aa39"
 }

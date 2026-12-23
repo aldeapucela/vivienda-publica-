@@ -9,8 +9,8 @@
   "localidad": "Viana de Cega",
   "provincia": "Valladolid",
   "direccion": "Calle del Rio 40-52; 47150 – Viana de Cega (Valladolid)",
-  "publicado_fuente": "2023-05-15T15:18:20+00:00",
-  "actualizado_fuente": "2025-05-14T10:25:34+00:00",
+  "publicado_fuente": "2023-05-15T15:18:20+02:00",
+  "actualizado_fuente": "2025-05-14T10:25:34+02:00",
   "documentos": [],
   "viviendas": [],
   "disponibilidad": {
@@ -20,7 +20,7 @@
     "proximamente": null,
     "ocupadas": null
   },
-  "capturado": "2026-08-17",
-  "sha256_pagina": "c85d2d8386e7ba8a1f66f5309ee36a7e0fbd986f60bd460657c202318b40f791",
-  "huella_datos": "a091dd3f7602be3125517a5d81c13dbec06974fc371b5f619be131f5936fc628"
+  "capturado": "2026-12-23",
+  "sha256_pagina": "c2e7c6bbe1c918bbc40ace85df2566dbf1ea0b2a966431816780fd072af7fafc",
+  "huella_datos": "c896d08a4b31cf57720728b027f89d7b0ab8f6ef8f8ba44e612213a8bf0b91bf"
 }

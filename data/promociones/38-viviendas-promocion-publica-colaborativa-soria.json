@@ -9,8 +9,8 @@
   "localidad": "Soria",
   "provincia": "Soria",
   "direccion": "C/Eduardo Saavedra nº71.",
-  "publicado_fuente": "2025-02-17T10:21:33+00:00",
-  "actualizado_fuente": "2025-12-23T09:53:29+00:00",
+  "publicado_fuente": "2025-02-17T10:21:33+01:00",
+  "actualizado_fuente": "2025-12-23T09:53:29+01:00",
   "documentos": [],
   "viviendas": [],
   "disponibilidad": {
@@ -20,7 +20,7 @@
     "proximamente": null,
     "ocupadas": null
   },
-  "capturado": "2026-08-17",
-  "sha256_pagina": "c36d973426228975e3eb00fe2869cc96489187ce8cfc909cff514720bc039894",
-  "huella_datos": "5cbdc2050014b485e20d0fb2728aebd2a8ecfe83b875281e1071b83a01109d6e"
+  "capturado": "2026-12-23",
+  "sha256_pagina": "4cc8a090c8d32304c756940ac3083972f7318d8398631f5a1be02d08e61b699d",
+  "huella_datos": "9291f069fdccbd30ff3044dca48728b4b438d811db58822f0902fc834701f959"
 }
